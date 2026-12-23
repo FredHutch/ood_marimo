@@ -1,5 +1,5 @@
 ---
-cluster: "gizmo"
+cluster: "chorus"
 form:
 # do these names need to be lowercase? It seems Rserver later cannot be found
 # but rserver shows up in the context json file. Changing it here to be consistent.
@@ -43,7 +43,7 @@ attributes:
     widget: select
     label: "Python Module Version"
     options:
-      - [ "fhPython/3.11.3-foss-2023a", "fhPython/3.11.3-foss-2023a" ]
+      - [ "fhPython/3.12.3-foss-2024a", "fhPython/3.12.3-foss-2024a" ]
     help: |
       Choose a python module to use with marimo. This means all the packages in that
       module will be available in your notebook. marimo only works with recent versions
